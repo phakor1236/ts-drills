@@ -12,10 +12,12 @@ pnpm test day4      # 關卡 1：行為（vitest，watch 模式）
 pnpm typecheck      # 關卡 2：型別（tsc --noEmit，strict）
 ```
 
-每道練習用的資料形狀都來自我真實的專案
-（[FlipSide](https://github.com/phakor1236/flipside) — 鏈上 1v1 價格對決，
-以及 [EventScope](https://github.com/phakor1236/eventscope) — 鏈上事件索引器），
-所以每一題都對應我實際寫過的程式碼。
+每道練習用的資料形狀都取自我自己的專案（FlipSide — 鏈上 1v1 價格對決；
+EventScope — 鏈上事件索引器，兩個 repo 目前未公開），
+所以每一題練的都是我真的會碰到的資料，不是教科書範例。
+
+**這個 repo 的解答都是我自己寫的**：每題把 stub 填完、測試轉綠，
+卡滿 15 分鐘才准看檔案底部的提示。
 
 | Day | 主題 | 狀態 |
 |-----|------|------|
